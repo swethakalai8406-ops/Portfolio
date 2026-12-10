@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swetha Subramaniyan | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17202e;--soft:#566175;--blue:#2747d9;--line:#e3e7ef;--tint:#f4f6fb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;color-scheme:light}
+body{background:#fff;color:var(--ink);font:400 17px/1.7 Manrope,system-ui,sans-serif}
+.wrap{max-width:920px;margin:auto;padding-left:24px;padding-right:24px}
+a{color:var(--blue);text-decoration:none;font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:24px;padding-top:24px}
+nav b{margin-right:auto}
+nav a{color:var(--soft)}
+header{text-align:center;padding-top:80px;padding-bottom:80px}
+.av{width:104px;height:104px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:2rem;font-weight:800;margin:0 auto 24px}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:800;line-height:1.1;letter-spacing:-.03em}
+header p{color:var(--soft);max-width:56ch;margin:16px auto 28px}
+.btn{display:inline-block;padding:11px 24px;border-radius:8px;background:var(--blue);color:#fff;border:2px solid var(--blue);margin:5px}
+.btn.alt{background:#fff;color:var(--blue)}
+section{display:grid;grid-template-columns:200px 1fr;gap:24px;border-top:1px solid var(--line);padding-top:48px;padding-bottom:48px}
+h2{font-size:1.2rem;font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--tint);border:1px solid var(--line);border-radius:30px;padding:6px 16px;font-weight:600;font-size:.95rem}
+.item{background:var(--tint);border-radius:12px;padding:20px 22px;margin-bottom:14px}
+.item p,.about{color:var(--soft)}
+footer{background:var(--ink);color:#fff;text-align:center;padding:56px 24px}
+footer a{color:#fff;margin:0 12px;text-decoration:underline}
+footer h2{font-size:1.8rem;margin-bottom:14px}
+@media (max-width:640px){section{grid-template-columns:1fr}}
+.hero{background:linear-gradient(135deg,#eef1ff,#fff 50%,#e8f8f6);border-radius:28px;margin-top:24px}
+header{padding:64px 20px 36px}
+h1{background:linear-gradient(90deg,#17202e,#2747d9,#087f78);-webkit-background-clip:text;background-clip:text;color:transparent}
+.av{background:linear-gradient(135deg,#2747d9,#0b9d8f);box-shadow:0 0 0 8px #fff}
+svg{display:block;width:100%;margin-top:36px;fill:none;stroke:#2747d9;stroke-width:2.5;stroke-dasharray:1200;animation:draw 3s ease forwards}
+@keyframes draw{from{stroke-dashoffset:1200}to{stroke-dashoffset:0}}
+.flow{list-style:none;border-left:3px solid #2747d9}
+.flow li{position:relative;padding:0 0 22px 24px}
+.flow li::before{content:"";position:absolute;left:-9px;top:7px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid #0b9d8f}
+.flow b{display:block}.flow span{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){svg{animation:none}}
+</style>
+</head>
+<body>
+<nav class="wrap"><b>Swetha Subramaniyan</b><a href="#about">About</a><a href="#skills">Skills</a><a href="#approach">Approach</a><a href="#contact">Contact</a></nav>
+<main class="wrap">
+<div class="hero"><header>
+  <div class="av" aria-hidden="true">SS</div>
+  <h1>Swetha Subramaniyan</h1>
+  <p>Third-year Electronics and Communication Engineering (ECE-DS) student, passionate about technology, innovation and solving real-world problems.</p>
+  <a class="btn" href="#approach">How I work</a><a class="btn alt" href="#contact">Contact me</a>
+<svg viewBox="0 0 600 60" aria-hidden="true"><path d="M0 30H150q15-40 30 0t30 0t30 0H330V10h30v40h30V10h30v20H600"/></svg>
+</header></div>
+<section id="about"><h2>About</h2>
+  <p class="about">I enjoy collaborating with teams, learning new technologies and turning creative ideas into practical applications. I’m enthusiastic about hackathons, challenging myself and contributing innovative ideas.</p>
+</section>
+<section id="skills"><h2>Skills</h2>
+  <div class="chips"><span>C</span><span>C++</span><span>Python</span><span>Problem-solving</span><span>Teamwork</span><span>Creative thinking</span><span>Quick learning</span></div>
+</section>
+<section id="approach"><h2>How I work</h2>
+  <ol class="flow">
+    <li><b>Understand</b><span>Start with the real problem and the people facing it.</span></li>
+    <li><b>Collaborate</b><span>Share ideas with the team and pick the strongest one.</span></li>
+    <li><b>Build</b><span>Turn it into a working prototype, then test and improve.</span></li>
+  </ol>
+</section>
+<section><h2>Interests</h2>
+  <p class="about">Hackathons, emerging technologies and building solutions with real impact.</p>
+</section>
+</main>
+<footer id="contact">
+  <h2>Let’s work together</h2>
+  <!-- Replace these three links with your own -->
+  <a href="mailto:you@example.com">Email</a><a href="https://github.com/your-username">GitHub</a><a href="https://www.linkedin.com/in/your-profile">LinkedIn</a>
+</footer>
+</body>
+</html>
